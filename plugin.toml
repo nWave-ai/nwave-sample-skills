@@ -1,0 +1,6 @@
+name = "nwave-sample-skills"
+version = "0.1.0"
+prefix = "nwsample"
+
+[contributes]
+skills = ["nwsample-hello"]
